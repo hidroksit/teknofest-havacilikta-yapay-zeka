@@ -1,0 +1,4 @@
+# Görev 2 (pozisyon kestirimi) — minimum bağımlılıklar
+# (frame_source/pandas simülasyon paketinde gerekmez; yalnız offline geliştirmede kullanılır)
+numpy>=1.24,<2.5
+opencv-python>=4.8,<5.1

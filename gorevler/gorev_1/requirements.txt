@@ -1,0 +1,8 @@
+# Gorev 1 (nesne tespiti) calisma bagimliliklari.
+ultralytics            # takimin best.pt'yi egittigi surume sabitlenmeli
+opencv-python>=4.10,<5
+numpy>=1.26,<3
+supervision==0.28.0    # ByteTrack; bu surumle test edildi, son anda yukseltme
+
+# Opsiyonel (config.USE_SAHI=True ise):
+# sahi

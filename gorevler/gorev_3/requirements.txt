@@ -1,0 +1,30 @@
+# DINOv3 + SAM Referans Nesne Tespiti — Bağımlılıklar
+# Kurulum: pip install -r requirements.txt
+
+# PyTorch (CUDA destekli sürüm için: https://pytorch.org/get-started/locally/)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# HuggingFace Transformers (DINOv3 model yükleme)
+transformers>=4.30.0
+
+# Bilimsel hesaplama
+numpy>=1.24.0
+scipy>=1.10.0
+
+# FAISS — referans nesne arama (kosinüs en-yakın-komşu)
+# GPU için: faiss-gpu. Yoksa torch fallback devreye girer.
+faiss-cpu>=1.7.4
+
+# Görüntü işleme
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# SAM (MobileSAM)
+ultralytics>=8.0.0
+
+# UI Framework
+streamlit>=1.30.0
+
+# Yardımcı
+tqdm>=4.65.0

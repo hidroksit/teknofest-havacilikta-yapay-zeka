@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Gizli bilgiler (takım adı, şifre, sunucu adresi)
+.env
+.env.*
+!example.env
+
+# Model ağırlıkları (README'deki "Model ağırlıkları" bölümüne bak)
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.engine
+weights/
+gorevler/gorev_1/ağırlıklar/
+gorevler/gorev_3/dinov3_vits16_3/.cache/
+
+# Arayüzün çalışırken ürettikleri
+TAKIM_BAGLANTI_ARAYUZU/_images/
+TAKIM_BAGLANTI_ARAYUZU/_logs/
+*.log
+*.rar
+*.zip
+
+# Yarışma verileri, test çıktıları, videolar
+veri/
+test/
+dogrulama/veri/
+gorev*_isaretli/
+*.mp4
+*.avi
+*.m4a
+*.webp
+
+# Streamlit / OS / IDE
+.streamlit/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+/tmp/
